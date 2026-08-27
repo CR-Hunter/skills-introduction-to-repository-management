@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @CR-Hunter
+/src/backend/database.py      @CR-Hunter
+/src/backend/routers/auth.py  @CR-Hunter
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @CR-Hunter
